@@ -154,6 +154,8 @@ void searchEndsWith(PackageElement packageElement, String word, String packageIt
 ```
 
 ### HashMap<String, String> getClassLines (ClassElement classElement)
+This service provides the ability to capture a "HashMap" with all methods and fields of a "ClassElement" class where the first "String" corresponds to the line number "Line: XX" and the second "String" is the method or field
+
 
 ```java
 /**
@@ -165,6 +167,7 @@ HashMap<String, String> getClassLines (ClassElement classElement);
 ```
 
 ### List<String> getMethodLines()
+This service provides the ability to pick a "List" of "Strings" with all methods of a class "ClassElement" with the format "class :: Line XX - methoddName" where '::' and '-' are delimiters
 
 ```java
 /**
@@ -175,6 +178,7 @@ List<String> getMethodLines();
 ```
 
 ### List<String> getFieldsLines()
+This service provides the ability to pick a "List" of "Strings" with all fields of a class "ClassElement" with the format "class :: Line XX - fieldName" where '::' and '-' are delimiters
 
 ```java
 /**
