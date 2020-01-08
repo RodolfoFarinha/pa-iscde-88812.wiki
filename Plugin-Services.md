@@ -74,7 +74,7 @@ void searchAllFileEndsWith(PackageElement packageElement, String word, String pa
 ```
 
 ### searchEquals(PackageElement packageElement, String word, String packageItem, boolean types, boolean methods, boolean fields)
-This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem", returning all references that starts with the word.
+This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem" and with a series of conditions (types, methods and fields), returning all references that are equals with the word.
 
 ```java
 /**
@@ -90,6 +90,7 @@ void searchEquals(PackageElement packageElement, String word, String packageItem
 ```
 
 ### searchEqualsCaseSensitive(PackageElement packageElement, String word, String packageItem, boolean types, boolean methods, boolean fields)
+This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem" and with a series of conditions (types, methods and fields), returning all references that are equals and case sensitive with the word.
 
 ```java
 /**
@@ -105,6 +106,7 @@ void searchEqualsCaseSensitive(PackageElement packageElement, String word, Strin
 ```
 
 ### searchContains(PackageElement packageElement, String word, String packageItem, boolean types, boolean methods, boolean fields)
+This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem" and with a series of conditions (types, methods and fields), returning all references that contains the word.
 
 ```java
 /**
@@ -120,6 +122,7 @@ void searchContains(PackageElement packageElement, String word, String packageIt
 ```
 
 ### searchStartsWith(PackageElement packageElement, String word, String packageItem, boolean types, boolean methods, boolean fields)
+This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem" and with a series of conditions (types, methods and fields), returning all references that starts with the word.
 
 ```java
 /**
@@ -135,6 +138,7 @@ void searchStartsWith(PackageElement packageElement, String word, String package
 ```
 
 ### searchEndsWith(PackageElement packageElement, String word, String packageItem, boolean types, boolean methods, boolean fields)
+This service provides the ability to insert a "string word" search reference to all lines of all files within a given package (PackageElement packageElement) with the possibility of restricting it to a sub package of that, with the attribute "String packageItem" and with a series of conditions (types, methods and fields), returning all references that ends with the word.
 
 ```java
 /**
