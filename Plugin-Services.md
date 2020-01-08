@@ -1,1 +1,2 @@
-# Test Services
+# Introduction
+The plug-in provides a number of services that can search for references based on some criteria and then display the results in a tree located in the lower right corner of the plugin's graphical interface.
