@@ -1,6 +1,7 @@
 # Introduction
 The component can be extended by other plugins, allowing a capture of the word that the user is searching, able to receive a new word and a file to perform a replace function.
 
+# Interface Implementation
 ```java
 /**
  * Allows to do a replace with a desired String in all lines of file
@@ -26,3 +27,7 @@ public interface SearchReplace {
 	String getNewString();
 }
 ```
+
+The plugin extension point implements a "search" method, which sends to the client, which extends the point, the reference searched by the user.
+
+Later, if the customer wants to replace, they can return a file (which they want to replace the word) and the new word that will replace it.
